@@ -24,7 +24,7 @@
 <div class="demobar">Демо-версия сайта для «ЧленоСторой». Цены примерные — подставим ваши.</div>
 <header class="hdr">
   <div class="wrap hdr__in">
-    <a class="logo" href="#top"><span class="logo__mark" aria-hidden="true"></span><span>ЧленоСторой</span></a>
+    <a class="logo " href="#top"><span class="logo__mark" aria-hidden="true"></span><span>ЧленоСторой</span></a>
     <nav class="hdr__nav"><a href="#calc">Калькулятор</a><a href="#prices">Цены</a><a href="#steps">Как работаем</a><a href="#contacts">Контакты</a></nav>
     <a class="hdr__tel" href="tel:+79111723727">+7 (911) 172-37-27</a>
   </div>
@@ -44,7 +44,15 @@
   </div>
 
   <form class="calc" id="calc" aria-label="Калькулятор стоимости забора">
-    <div class="calc__draw"><svg id="fence" viewBox="0 0 640 300" role="img" aria-label="Схема забора"></svg></div>
+    <div class="calc__draw" id="draw">
+      <svg id="fence" viewBox="0 0 640 300" role="img" aria-label="Схема забора"></svg>
+      <div class="v3d" id="v3d" hidden><p class="v3d__msg">Загружаем 3D…</p></div>
+      <div class="view" role="group" aria-label="Вид"><button type="button" class="view__btn is-on" data-view="2d">Схема</button><button type="button" class="view__btn" data-view="3d">3D</button></div>
+      <div class="v3d__bar" id="v3dbar" hidden>
+        <div class="swatches" id="swatches" role="group" aria-label="Цвет"></div>
+        <button type="button" class="v3d__open" id="v3dopen" hidden>Открыть ворота</button>
+      </div>
+    </div>
     <div class="calc__body">
       <fieldset class="calc__group">
         <legend>Материал</legend>
@@ -146,5 +154,5 @@
 
 <script type="application/json" id="site-config">{"fences":[{"id":"profnastil","title":"Профнастил","pricePerMeter":1000,"heights":[{"value":1.5,"factor":0.9},{"value":1.8,"factor":1},{"value":2,"factor":1.1}]},{"id":"evroshtaketnik","title":"Евроштакетник","pricePerMeter":1200,"heights":[{"value":1.5,"factor":0.9},{"value":1.8,"factor":1},{"value":2,"factor":1.12}]},{"id":"3d-setka","title":"3D-сетка","pricePerMeter":233200,"heights":[{"value":1.53,"factor":0.95},{"value":1.73,"factor":1},{"value":2.03,"factor":1.15}]},{"id":"setka-rabica","title":"Сетка-рабица","pricePerMeter":1300,"heights":[{"value":1.5,"factor":0.9},{"value":1.8,"factor":1},{"value":2,"factor":1.1}]}],"gates":[{"id":"otkatnye","title":"Откатные ворота","priceFrom":85000},{"id":"raspashnye","title":"Распашные ворота","priceFrom":32000},{"id":"kalitka","title":"Калитка","priceFrom":12000},{"id":"avtomatika","title":"Автоматика для ворот","priceFrom":38000}],"extras":[{"id":"demontazh","title":"Демонтаж старого забора","price":5000,"unit":"meter"},{"id":"vyezd","title":"Выезд замерщика","price":0,"unit":"fixed"}]}</script>
 <script src="../t/profil/assets/calc.js" defer></script>
-</body>
+<script>(function(){try{var k='wz-me',s=sessionStorage,v='wzv:'+"chlenostoroy-ekaterinburg";if(location.hash=='#me'){localStorage.setItem(k,'1');history.replaceState(null,'',location.pathname+location.search)}if(localStorage.getItem(k)||s.getItem(v))return;s.setItem(v,'1');new Image().src="https://zabor-builder.perevernihatamaks.workers.dev/v/chlenostoroy-ekaterinburg"+'?d='+(matchMedia('(pointer:coarse)').matches?'m':'d')}catch(e){}})()</script></body>
 </html>
