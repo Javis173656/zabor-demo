@@ -167,3 +167,7 @@ h2 { font-size: clamp(24px, 3vw, 36px); }
 .swatch.is-on { outline: 2px solid var(--dark, #1b1f23); outline-offset: 2px; }
 .v3d__open { font: inherit; font-size: 13px; font-weight: 600; padding: 7px 14px; border-radius: 999px; border: 1px solid currentColor; background: transparent; color: var(--ink, #1b1f23); cursor: pointer; margin-left: auto; }
 @media (max-width: 600px) { .v3d { aspect-ratio: 4 / 3; } .swatch { width: 30px; height: 30px; } }
+
+/* логотип фирмы (business.logo) */
+.logo__img { display: block; height: 40px; width: auto; max-width: 200px; object-fit: contain; flex: none; }
+@media (max-width: 600px) { .logo__img { height: 34px; max-width: 150px; } }

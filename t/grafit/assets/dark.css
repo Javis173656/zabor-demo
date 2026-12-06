@@ -39,3 +39,5 @@ body { background: var(--paper); }
 .v3d__bar { border-top-color: var(--line); }
 .swatch { border-color: rgb(255 255 255 / .18); }
 .swatch.is-on { outline-color: var(--yellow); }
+/* логотип на тёмной шапке — на светлой подложке, чтобы тёмный логотип не пропал */
+.logo__img { background: #fff; padding: 4px 8px; border-radius: 6px; box-sizing: content-box; height: 32px; }
