@@ -56,3 +56,5 @@ h1 { font-size: clamp(32px, 4.4vw, 54px); }
 .v3d__open { color: var(--green); }
 
 @media (max-width: 600px) { .sec--steps { border-radius: 0; width: 100%; margin-bottom: 0; } .calc__total { border-radius: 0; } }
+.v3d__zoom { border-radius: 16px; }
+.v3d__zoom button { border-radius: 12px; color: var(--green); }

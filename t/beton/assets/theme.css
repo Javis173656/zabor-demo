@@ -61,3 +61,6 @@ h1 { font-size: clamp(34px, 5.2vw, 64px); }
 .swatch { border-radius: 0; border: 2px solid #111; }
 .swatch.is-on { outline: 3px solid var(--yellow); outline-offset: 2px; }
 .v3d__open { border-radius: 0; border: 2px solid #111; }
+.v3d__zoom { border-radius: 0; background: #fff; border: 2px solid #111; box-shadow: 3px 3px 0 #111; }
+.v3d__zoom button { border-radius: 0; color: #111; }
+.v3d__zoom button:hover { background: var(--yellow); }
