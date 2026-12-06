@@ -32,3 +32,10 @@ body { background: var(--paper); }
   linear-gradient(var(--yellow) 0 0) 100% 100% / 5px 100% no-repeat, linear-gradient(var(--ink) 0 0) 0 30% / 100% 3px no-repeat,
   linear-gradient(var(--ink) 0 0) 0 75% / 100% 3px no-repeat; }
 .btn--accent, .mbar { color: #131618; }
+
+/* 3D-просмотр */
+.view { background: rgb(27 31 34 / .92); box-shadow: 0 1px 4px rgb(0 0 0 / .4); }
+.view__btn.is-on { background: var(--yellow); color: #131618; }
+.v3d__bar { border-top-color: var(--line); }
+.swatch { border-color: rgb(255 255 255 / .18); }
+.swatch.is-on { outline-color: var(--yellow); }

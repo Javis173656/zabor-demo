@@ -44,7 +44,15 @@
   </div>
 
   <form class="calc" id="calc" aria-label="Калькулятор стоимости забора">
-    <div class="calc__draw"><svg id="fence" viewBox="0 0 640 300" role="img" aria-label="Схема забора"></svg></div>
+    <div class="calc__draw" id="draw">
+      <svg id="fence" viewBox="0 0 640 300" role="img" aria-label="Схема забора"></svg>
+      <div class="v3d" id="v3d" hidden><p class="v3d__msg">Загружаем 3D…</p></div>
+      <div class="view" role="group" aria-label="Вид"><button type="button" class="view__btn is-on" data-view="2d">Схема</button><button type="button" class="view__btn" data-view="3d">3D</button></div>
+      <div class="v3d__bar" id="v3dbar" hidden>
+        <div class="swatches" id="swatches" role="group" aria-label="Цвет"></div>
+        <button type="button" class="v3d__open" id="v3dopen" hidden>Открыть ворота</button>
+      </div>
+    </div>
     <div class="calc__body">
       <fieldset class="calc__group">
         <legend>Материал</legend>

@@ -67,6 +67,7 @@
     if (s.dem) br += ' + демонтаж';
     breakEl.textContent = br;
     draw(s);
+    if (mode === '3d' && viewer) show3d(s);
   }
 
   // ---------- схема ----------
@@ -165,6 +166,88 @@
     if (o.t === 'swing') { const hw = (o.w - 18) / 2; return frame(o.x + 7, y, hw, h, kind) + frame(o.x + 11 + hw, y, hw, h, kind); }
     return frame(o.x + 7, y, o.w - 14, h, kind) + `<circle cx="${o.x + o.w - 15}" cy="${y + h / 2}" r="2.5" fill="${C.post}"/>`;
   }
+
+  // ---------- 3D ----------
+  // Просмотрщик грузится только по кнопке «3D»: three.js и модели — assets/3d/ (≈160 КБ + 25–390 КБ на модель).
+  const ASSETS = (document.currentScript && document.currentScript.src || '').replace(/calc\.js(\?.*)?$/, '');
+  const drawBox = document.getElementById('draw');
+  const v3dEl = document.getElementById('v3d');
+  const bar = document.getElementById('v3dbar');
+  const sw = document.getElementById('swatches');
+  const openBtn = document.getElementById('v3dopen');
+  const MODEL = { pn: 'fence-profnastil', shtak: 'fence-evroshtaketnik', mesh: 'fence-3d-setka', rab: 'fence-setka-rabica', pick: 'fence-profnastil' };
+  let viewer = null, mod = null, mode = '2d', color = '#114232', swModel = '';
+
+  function state3d(s) {
+    const ids = s.gates.map((g) => g.id + ' ' + g.title.toLowerCase());
+    const has = (re) => ids.some((x) => re.test(x));
+    const gates = [];
+    if (has(/otkat|откат/)) gates.push('otkatnye');
+    else if (has(/raspash|распаш/)) gates.push('raspashnye');
+    if (has(/kalit|калит/)) gates.push('kalitka');
+    return { model: MODEL[kindOf(s.f)], height: s.h.value, length: s.len, gates, auto: has(/avtomat|автомат|привод/) };
+  }
+
+  function swatches(model) {
+    if (model === swModel) return;
+    swModel = model;
+    const list = mod.colorsFor(model);
+    if (list.length && !list.some((c) => c[2] === color)) color = list[0][2];
+    sw.replaceChildren(...list.map(([ral, name, hex]) => {
+      const b = document.createElement('button');
+      b.type = 'button';
+      b.className = 'swatch' + (hex === color ? ' is-on' : '');
+      b.style.setProperty('--c', hex);
+      b.title = `RAL ${ral} · ${name}`;
+      b.setAttribute('aria-label', b.title);
+      b.addEventListener('click', () => {
+        color = hex;
+        sw.querySelectorAll('.swatch').forEach((x) => x.classList.toggle('is-on', x === b));
+        viewer.setColor(hex);
+      });
+      return b;
+    }));
+    sw.hidden = !list.length;
+  }
+
+  function show3d(s) {
+    const st = state3d(s);
+    swatches(st.model);
+    viewer.setColor(color);
+    openBtn.hidden = !st.gates.length;
+    viewer.resetOpen();
+    openBtn.dataset.label = st.gates.length === 1 && st.gates[0] === 'kalitka' ? 'Открыть калитку' : 'Открыть ворота';
+    openBtn.textContent = openBtn.dataset.label;
+    viewer.set(st).catch(() => { v3dEl.querySelector('.v3d__msg').textContent = 'Не удалось загрузить 3D. Проверьте интернет.'; });
+  }
+
+  async function setMode(m) {
+    mode = m;
+    drawBox.querySelectorAll('.view__btn').forEach((b) => b.classList.toggle('is-on', b.dataset.view === m));
+    svg.style.display = m === '3d' ? 'none' : '';
+    v3dEl.hidden = bar.hidden = m !== '3d';
+    if (m !== '3d') return;
+    try {
+      if (!mod) mod = await import(ASSETS + '3d/viewer3d.js');
+      if (!viewer) {
+        const bg = getComputedStyle(drawBox).backgroundColor || '#eef0ea';
+        viewer = mod.mount(v3dEl, { modelsUrl: ASSETS + '3d', background: bg });
+        v3dEl.viewer = viewer;
+      }
+      show3d(read());
+    } catch (e) {
+      v3dEl.querySelector('.v3d__msg').textContent = 'На этом устройстве 3D не работает — смотрите схему.';
+      setTimeout(() => setMode('2d'), 2500);
+    }
+  }
+  drawBox.addEventListener('click', (e) => {
+    const b = e.target.closest('.view__btn');
+    if (b && b.dataset.view !== mode) setMode(b.dataset.view);
+  });
+  openBtn.addEventListener('click', () => {
+    const open = viewer.toggleOpen();
+    openBtn.textContent = open ? 'Закрыть' : openBtn.dataset.label;
+  });
 
   // ---------- события ----------
   form.addEventListener('change', (e) => {
