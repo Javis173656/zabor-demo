@@ -1,0 +1,56 @@
+/* Тема «Коралл» поверх profil/assets/style.css.
+   Палитра — Coral Teal (21st.dev/community/themes/coral-teal): белый, коралл, бирюза, тёмно-синий; скругление 12px.
+   Коралл для кнопок с белым текстом чуть затемнён (#ff4d4d → #e8403d), бирюза для текста — тёмная (#0f766e): иначе не читается. */
+:root {
+  --paper: #ffffff; --card: #f8fafc; --ink: #0a0a0b; --ink2: #334155; --muted: #64748b; --line: #e2e8f0;
+  --green: #0f766e; --green-t: #e6faf6; --yellow: #e8403d; --yellow-d: #d33431; --dark: #0f172a;
+  --coral: #ff4d4d; --teal: #2dd4bf;
+  --r: 12px; --head: Golos, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --f-post: #0f172a; --f-ground: #94a3b8; --f-hatch: #e2e8f0; --f-dim: #475569; --f-text: #0f172a; --f-label-bg: #f1f5f9;
+  --f-picket: #334155; --f-rail: #0f172a; --f-mesh: #0f766e; --f-rab: #64748b;
+}
+h1, h2 { font-weight: 800; letter-spacing: -0.035em; }
+h1 { font-size: clamp(34px, 5vw, 60px); }
+.demobar { background: var(--dark); color: #cbd5e1; }
+.eyebrow { color: var(--yellow); letter-spacing: .1em; }
+.eyebrow--light { color: var(--teal); }
+.hdr { border-bottom-color: var(--line); }
+.btn { border-radius: 12px; }
+.btn--accent, .btn--accent:hover { color: #fff; }
+.btn--accent { box-shadow: 0 10px 30px -10px rgb(255 77 77 / .55); }
+.btn--line { border-color: var(--line); }
+.btn--line:hover { border-color: var(--ink); background: var(--ink); color: #fff; }
+.facts li::before { width: 10px; height: 10px; top: .5em; border-radius: 50%; background: var(--teal); }
+
+.calc { border: 1px solid var(--line); background: #fff; box-shadow: 0 4px 15px rgb(0 0 0 / .05), 0 30px 60px -40px rgb(15 23 42 / .35); }
+.calc__draw { background-color: #f8fafc;
+  background-image: radial-gradient(rgb(15 23 42 / .12) 1px, transparent 1.2px); background-size: 18px 18px; }
+.chip span { border-radius: 10px; border-color: var(--line); background: #fff; }
+.chip:hover span { border-color: #cbd5e1; }
+.len__num { border-radius: 10px; background: #fff; }
+.calc__total { background: var(--dark); }
+.calc__label, .calc__break { color: #94a3b8; }
+
+.sec--steps { background: var(--card); border-color: var(--line); }
+.steps li::before { content: counter(s); width: 40px; height: 40px; padding: 0; margin-bottom: 16px; border: 0; border-radius: 12px;
+  background: var(--green-t); color: var(--green); display: grid; place-items: center; font-size: 17px; }
+.plist li { border-bottom-color: var(--line); }
+.works img { border-radius: 14px; }
+.contacts { background: var(--dark); }
+.contacts dt { color: #94a3b8; }
+.contacts__tel:hover { color: var(--teal); }
+.mbar { color: #fff; border-radius: 12px; }
+
+/* логотип — коралловый квадрат с бирюзовой планкой */
+.logo__mark { width: 24px; height: 24px; border-radius: 7px; background:
+  linear-gradient(var(--teal) 0 0) 50% 62% / 14px 4px no-repeat, var(--coral); }
+
+/* 3D */
+.view { border-radius: 12px; }
+.view__btn { border-radius: 9px; }
+.view__btn.is-on { background: var(--dark); }
+.swatch { border-radius: 8px; }
+.swatch.is-on { outline-color: var(--yellow); }
+.v3d__open { color: var(--green); }
+.v3d__zoom { border-radius: 12px; }
+.v3d__zoom button { border-radius: 9px; color: var(--dark); }

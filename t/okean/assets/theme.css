@@ -1,0 +1,55 @@
+/* Тема «Океан» поверх profil/assets/style.css.
+   Палитра — Ocean SaaS (21st.dev/community/themes/ocean-saas): белый, нейтральный серый, глубокий синий; скругление 10px. */
+:root {
+  --paper: #ffffff; --card: #fcfcfc; --ink: #0c0a09; --ink2: #3f3f46; --muted: #71717a; --line: #e4e4e7;
+  --green: #0369a1; --green-t: #e0f2fe; --yellow: #0369a1; --yellow-d: #075985; --dark: #171717;
+  --r: 10px; --head: Golos, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --f-post: #171717; --f-ground: #a1a1aa; --f-hatch: #e4e4e7; --f-dim: #52525b; --f-text: #0c0a09; --f-label-bg: #f4f4f5;
+  --f-picket: #3f3f46; --f-rail: #171717; --f-mesh: #0369a1; --f-rab: #71717a;
+}
+h1, h2 { font-weight: 700; letter-spacing: -0.035em; }
+h1 { font-size: clamp(32px, 4.8vw, 58px); }
+.demobar { background: var(--dark); color: #d4d4d8; }
+.eyebrow { color: var(--green); letter-spacing: .08em; }
+.eyebrow--light { color: #7dd3fc; }
+.hdr { background: rgb(255 255 255 / .85); backdrop-filter: saturate(1.6) blur(10px); border-bottom-color: var(--line); }
+.btn { border-radius: 10px; }
+.btn--accent, .btn--accent:hover { color: #fff; }
+.btn--accent { box-shadow: 0 1px 3px rgb(0 0 0 / .1), inset 0 1px 0 rgb(255 255 255 / .15); }
+.btn--line { border-color: #d4d4d8; border-width: 1px; }
+.btn--line:hover { border-color: var(--ink); background: var(--ink); color: #fff; }
+.facts li::before { width: 16px; height: 16px; top: .25em; border-radius: 50%; background: var(--green-t);
+  box-shadow: inset 0 0 0 5px var(--green-t), inset 0 0 0 8px var(--green); }
+.facts li { padding-left: 28px; }
+
+.calc { border: 1px solid var(--line); box-shadow: 0 1px 3px rgb(0 0 0 / .08), 0 24px 50px -30px rgb(3 105 161 / .3); }
+.calc__draw { background-color: #f8fafc;
+  background-image: linear-gradient(rgb(3 105 161 / .06) 1px, transparent 1px), linear-gradient(90deg, rgb(3 105 161 / .06) 1px, transparent 1px); }
+.chip span { border-radius: 8px; border-width: 1px; border-color: var(--line); }
+.chip:hover span { border-color: #a1a1aa; }
+.len__num { border-radius: 8px; background: #fff; }
+.calc__total { background: var(--dark); }
+.calc__label, .calc__break { color: #a1a1aa; }
+
+.sec--steps { background: #f4f4f5; border-color: var(--line); }
+.steps li::before { content: "Шаг " counter(s); font-size: 13px; letter-spacing: .06em; text-transform: uppercase; color: var(--green); border-bottom: 1px solid #d4d4d8; }
+.plist li { border-bottom: 1px solid var(--line); }
+.works img { border-radius: 10px; }
+.contacts { background: var(--dark); }
+.contacts dt { color: #a1a1aa; }
+.contacts__tel:hover { color: #7dd3fc; }
+.mbar { color: #fff; border-radius: 10px; }
+
+/* логотип — волна */
+.logo__mark { width: 24px; height: 24px; border-radius: 7px; background:
+  radial-gradient(circle at 50% 120%, #7dd3fc 0 42%, transparent 43%), var(--green); }
+
+/* 3D */
+.view { border-radius: 10px; }
+.view__btn { border-radius: 7px; }
+.view__btn.is-on { background: var(--green); }
+.swatch { border-radius: 6px; }
+.swatch.is-on { outline-color: var(--green); }
+.v3d__open { color: var(--green); }
+.v3d__zoom { border-radius: 10px; }
+.v3d__zoom button { border-radius: 7px; color: var(--green); }

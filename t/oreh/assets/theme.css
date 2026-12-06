@@ -1,0 +1,60 @@
+/* Тема «Орех» поверх profil/assets/style.css.
+   Палитра — Walnut Grove (21st.dev/community/themes/walnut-grove): тёплый белый, орех, графит, хвоя; почти острые углы. */
+:root {
+  --paper: #fbfaf8; --card: #ffffff; --ink: #1d2630; --ink2: #3f4a55; --muted: #67737f; --line: #d5d9dd;
+  --green: #81532f; --green-t: #f4ece4; --yellow: #81532f; --yellow-d: #6a4426; --dark: #272e35;
+  --pine: #3d6650;
+  --r: 4px; --head: Golos, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --f-post: #272e35; --f-ground: #9aa3ab; --f-hatch: #dde1e4; --f-dim: #56616c; --f-text: #1d2630; --f-label-bg: #f1ece6;
+  --f-picket: #81532f; --f-rail: #272e35; --f-mesh: #3d6650; --f-rab: #6c7782;
+}
+h1, h2 { font-weight: 700; letter-spacing: -0.03em; }
+h1 { font-size: clamp(32px, 4.6vw, 56px); }
+.demobar { background: var(--dark); color: #c9ced3; }
+.eyebrow { color: var(--pine); letter-spacing: .1em; }
+.eyebrow--light { color: #d9b28c; }
+.hdr { border-bottom: 1px solid var(--line); }
+.btn { border-radius: 2px; }
+.btn--accent, .btn--accent:hover { color: #fbfaf8; }
+.btn--accent { box-shadow: 0 2px 4px rgb(0 0 0 / .1); }
+.btn--line { border-color: var(--ink); }
+.btn--line:hover { color: #fff; }
+.facts li::before { width: 12px; height: 4px; top: .7em; border-radius: 0; background: var(--green); }
+
+.calc { border: 1px solid var(--line); box-shadow: 0 2px 4px rgb(0 0 0 / .06), 0 24px 48px -30px rgb(39 46 53 / .4); }
+/* чертёж — светлая древесина с волокнами */
+.calc__draw { background-color: #f1ece6;
+  background-image: linear-gradient(rgb(129 83 47 / .07) 1px, transparent 1px), linear-gradient(90deg, rgb(129 83 47 / .07) 1px, transparent 1px); }
+.calc__group legend { letter-spacing: .02em; }
+.chip span { border-radius: 2px; border-width: 1px; }
+.chip:hover span { border-color: #a9b1b8; }
+.len__num { border-radius: 2px; background: #fff; }
+.calc__total { background: var(--dark); }
+.calc__label, .calc__break { color: #a3acb5; }
+
+.sec--steps { background: var(--dark); color: #e6e9ec; border: 0; }
+.sec--steps h2 { color: #fff; }
+.sec--steps .eyebrow { color: #d9b28c; }
+.steps li::before { color: #d9b28c; border-bottom: 1px solid #3c454e; }
+.steps p { color: #a3acb5; }
+.plist li { border-bottom: 1px solid var(--line); }
+.works img { border-radius: 2px; }
+.contacts { background: #1f252b; }
+.contacts dt { color: #a3acb5; }
+.contacts__tel:hover { color: #d9b28c; }
+.mbar { color: #fbfaf8; border-radius: 2px; }
+
+/* логотип — три доски штакетника */
+.logo__mark { width: 24px; height: 24px; background:
+  linear-gradient(var(--green) 0 0) 0 4px / 6px 20px no-repeat, linear-gradient(var(--green) 0 0) 9px 0 / 6px 24px no-repeat,
+  linear-gradient(var(--green) 0 0) 18px 4px / 6px 20px no-repeat, linear-gradient(var(--pine) 0 0) 0 12px / 24px 3px no-repeat; }
+
+/* 3D */
+.view { border-radius: 3px; }
+.view__btn { border-radius: 2px; }
+.view__btn.is-on { background: var(--green); }
+.swatch { border-radius: 2px; }
+.swatch.is-on { outline-color: var(--green); }
+.v3d__open { border-radius: 2px; color: var(--green); }
+.v3d__zoom { border-radius: 3px; }
+.v3d__zoom button { border-radius: 2px; color: var(--green); }
