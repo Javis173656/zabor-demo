@@ -230,7 +230,9 @@
     try {
       if (!mod) mod = await import(ASSETS + '3d/viewer3d.js');
       if (!viewer) {
-        const bg = getComputedStyle(drawBox).backgroundColor || '#eef0ea';
+        // фон 3D: переменная темы --v3d-bg, иначе фон чертежа
+        const cs = getComputedStyle(drawBox);
+        const bg = cs.getPropertyValue('--v3d-bg').trim() || cs.backgroundColor || '#eef0ea';
         viewer = mod.mount(v3dEl, { modelsUrl: ASSETS + '3d', background: bg });
         v3dEl.viewer = viewer;
       }

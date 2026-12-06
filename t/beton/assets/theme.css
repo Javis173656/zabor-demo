@@ -1,0 +1,63 @@
+/* Тема «Бетон» поверх profil/assets/style.css: брутализм — серый бетон, чёрные рамки, жёсткие тени, оранжевый акцент */
+:root {
+  --paper: #e7e6e2; --card: #f6f5f2; --ink: #111111; --ink2: #3b3b3b; --muted: #6b6a66; --line: #111111;
+  --green: #111111; --green-t: #ffe2d3; --yellow: #ff5a1f; --yellow-d: #ef4a0f; --dark: #111111;
+  --r: 0px;
+  --f-post: #111111; --f-ground: #111111; --f-hatch: #b9b7b0; --f-dim: #3b3b3b; --f-text: #111111; --f-label-bg: #f6f5f2;
+  --f-picket: #222222; --f-rail: #111111; --f-mesh: #ff5a1f; --f-rab: #555555;
+}
+h1, h2 { text-transform: uppercase; font-weight: 800; letter-spacing: -0.03em; line-height: .98; }
+h1 { font-size: clamp(34px, 5.2vw, 64px); }
+.demobar { background: var(--yellow); color: #111; font-weight: 600; }
+.eyebrow { display: inline-block; color: #111; background: var(--yellow); padding: 3px 8px; font-weight: 700; }
+.eyebrow--light { color: #111; }
+.hdr { background: var(--paper); backdrop-filter: none; border-bottom: 3px solid #111; }
+.hdr__nav a { color: #111; font-weight: 600; }
+.btn { border-radius: 0; border: 2px solid #111; font-weight: 700; box-shadow: 4px 4px 0 #111; transition: transform .1s, box-shadow .1s; }
+.btn:hover { transform: translate(-1px, -1px); box-shadow: 5px 5px 0 #111; }
+.btn:active { transform: translate(3px, 3px); box-shadow: 1px 1px 0 #111; }
+.btn--accent { color: #111; }
+.btn--line { background: #fff; }
+.btn--line:hover { background: #111; color: #fff; }
+.btn--light { border-color: #fff; box-shadow: 4px 4px 0 var(--yellow); }
+.facts li::before { width: 12px; height: 12px; top: .45em; background: var(--yellow); border: 2px solid #111; }
+
+.calc { border: 3px solid #111; box-shadow: 10px 10px 0 #111; }
+.calc__draw { background-color: #fff; border-bottom: 3px solid #111;
+  background-image: radial-gradient(#b9b7b0 1px, transparent 1.2px); background-size: 16px 16px; }
+.calc__group legend { color: #111; text-transform: uppercase; letter-spacing: .06em; font-size: 12px; font-weight: 700; }
+.chip span { border-radius: 0; border: 2px solid #111; background: #fff; }
+.chip small { color: #555; }
+.chip:hover span { background: #fff4ee; border-color: #111; }
+.chip input:checked + span { background: var(--yellow); border-color: #111; }
+.chip input:checked + span small { color: #111; }
+.len input[type=range] { accent-color: var(--yellow); }
+.len__num { border-radius: 0; border: 2px solid #111; background: #fff; }
+.toggle input { accent-color: var(--yellow); }
+.calc__total { background: #111; border-top: 3px solid #111; }
+.calc__sum { color: var(--yellow); }
+.calc__label, .calc__break { color: #b3b1ab; }
+
+.sec--steps { background: var(--yellow); border-block: 3px solid #111; }
+.sec--steps .eyebrow { background: #111; color: var(--yellow); }
+.steps li { padding-right: 20px; }
+.steps li::before { color: #111; font-size: 40px; line-height: 1; border-bottom: 3px solid #111; }
+.steps p { color: #222; }
+.plist li { border-bottom: 2px solid #111; }
+.plist b { background: #111; color: #fff; padding: 2px 8px; }
+.works img { border-radius: 0; border: 3px solid #111; }
+.contacts { background: #111; border-top: 3px solid #111; }
+.contacts .eyebrow { color: #111; }
+.contacts__tel:hover { color: var(--yellow); }
+.mbar { border-radius: 0; border: 3px solid #111; color: #111; box-shadow: 5px 5px 0 #111; }
+
+.logo__mark { width: 22px; height: 22px; background: var(--yellow); border: 3px solid #111; }
+
+/* 3D */
+.view { border-radius: 0; background: #fff; border: 2px solid #111; box-shadow: 3px 3px 0 #111; }
+.view__btn { border-radius: 0; }
+.view__btn.is-on { background: #111; color: #fff; }
+.v3d__bar { border-top: 3px solid #111; }
+.swatch { border-radius: 0; border: 2px solid #111; }
+.swatch.is-on { outline: 3px solid var(--yellow); outline-offset: 2px; }
+.v3d__open { border-radius: 0; border: 2px solid #111; }

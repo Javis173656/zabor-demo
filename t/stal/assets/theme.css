@@ -1,0 +1,68 @@
+/* Тема «Сталь» поверх profil/assets/style.css: холодный индустриальный, чертёж-«синька», капс, острые углы */
+:root {
+  --paper: #eef1f4; --card: #fff; --ink: #111821; --ink2: #44505d; --muted: #6f7b88; --line: #d3dae2;
+  --green: #1d5fae; --green-t: #e2ecf8; --yellow: #1d5fae; --yellow-d: #154c8f; --dark: #0f1722;
+  --r: 3px; --head: Golos, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  /* чертёж — белые линии на синем */
+  --f-post: #eef5ff; --f-ground: #8db2dc; --f-hatch: #2d5384; --f-dim: #b3cbe8; --f-text: #ffffff; --f-label-bg: #123561;
+  --f-picket: #d6e6fa; --f-rail: #a9c6ea; --f-mesh: #8fd3ff; --f-rab: #b3cbe8;
+  --v3d-bg: #dde5ee; /* 3D на светлой стали: тёмные цвета листа на синем не читаются */
+}
+h1, h2 { text-transform: uppercase; font-weight: 700; letter-spacing: .01em; line-height: 1.02; }
+h1 { font-size: clamp(32px, 4.8vw, 58px); }
+h2 { font-size: clamp(22px, 2.6vw, 32px); }
+.demobar { background: #0b1119; color: #9fb0c3; }
+.eyebrow { color: var(--green); font-weight: 700; letter-spacing: .14em; }
+.eyebrow::before { content: ""; display: inline-block; width: 18px; height: 3px; background: var(--green); vertical-align: middle; margin-right: 10px; }
+.eyebrow--light { color: #8fc1ff; }
+.eyebrow--light::before { background: #8fc1ff; }
+.hdr { border-bottom: 2px solid var(--ink); }
+.logo { text-transform: uppercase; letter-spacing: .04em; font-family: var(--head); }
+.btn { border-radius: 2px; text-transform: uppercase; letter-spacing: .06em; font-size: 14px; font-weight: 700; }
+.btn--accent, .btn--accent:hover { color: #fff; }
+.btn--line { border-color: var(--ink); }
+.btn--line:hover { color: #fff; }
+.facts li::before { width: 10px; height: 10px; top: .5em; background: none; border: 2px solid var(--green); transform: rotate(45deg); }
+
+.calc { border: 2px solid var(--ink); box-shadow: none; }
+.calc__draw { background-color: #123561; border-bottom: 2px solid var(--ink);
+  background-image: linear-gradient(rgb(255 255 255 / .07) 1px, transparent 1px), linear-gradient(90deg, rgb(255 255 255 / .07) 1px, transparent 1px),
+  linear-gradient(rgb(255 255 255 / .12) 1px, transparent 1px), linear-gradient(90deg, rgb(255 255 255 / .12) 1px, transparent 1px);
+  background-size: 20px 20px, 20px 20px, 100px 100px, 100px 100px; }
+.v3d__msg { color: #b3cbe8; }
+.v3d[data-state="ready"] { background: var(--v3d-bg); }
+.calc__group legend { text-transform: uppercase; letter-spacing: .08em; font-size: 12px; }
+.chip span { border-radius: 2px; }
+.chip:hover span { border-color: #9fb0c3; }
+.len__num { border-radius: 2px; background: #fff; }
+.calc__total { background: var(--dark); }
+.calc__label, .calc__break { color: #8fa3ba; }
+
+.sec--steps { background: var(--dark); color: #e8eef5; border: 0; }
+.sec--steps h2 { color: #fff; }
+.sec--steps .eyebrow { color: #8fc1ff; }
+.sec--steps .eyebrow::before { background: #8fc1ff; }
+.steps li::before { content: counter(s); color: #8fc1ff; font-size: 44px; line-height: 1; border-bottom: 2px solid #2b3a4d; }
+.steps p { color: #a9b8c8; }
+.plist li { border-bottom: 1px solid var(--line); }
+.plist b { font-family: var(--head); font-size: 18px; }
+.works img { border-radius: 2px; }
+.contacts { background: #123561; }
+.contacts dt { color: #9fbbe0; }
+.contacts__tel:hover { color: #8fc1ff; }
+.mbar { color: #fff; border-radius: 4px; text-transform: uppercase; letter-spacing: .05em; font-size: 14px; }
+
+/* логотип — двутавр */
+.logo__mark { width: 22px; height: 22px; background:
+  linear-gradient(var(--green) 0 0) 0 0 / 100% 5px no-repeat, linear-gradient(var(--green) 0 0) 0 100% / 100% 5px no-repeat,
+  linear-gradient(var(--ink) 0 0) 50% 0 / 5px 100% no-repeat; }
+
+/* 3D: переключатель на синем фоне */
+.view { background: rgb(15 23 34 / .85); }
+.view__btn { color: #d6e6fa; border-radius: 2px; }
+.view__btn.is-on { background: #fff; color: var(--dark); }
+.view { border-radius: 3px; }
+.v3d__bar { background: #fff; border-top: 2px solid var(--ink); }
+.swatch { border-radius: 2px; }
+.swatch.is-on { outline-color: var(--green); }
+.v3d__open { border-radius: 2px; }

@@ -1,0 +1,48 @@
+/* Тема «Кирпич» поверх profil/assets/style.css: тёплый крем + терракота, мягкие формы, заголовки Golos */
+:root {
+  --paper: #f6efe6; --card: #fffaf4; --ink: #2a1d17; --ink2: #5e4b40; --muted: #8b7769; --line: #e8d9c7;
+  --green: #a4452c; --green-t: #f7e3da; --yellow: #a4452c; --yellow-d: #8d3923; --dark: #2a1d17;
+  --r: 18px; --head: Golos, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --f-post: #3a2a22; --f-ground: #a08a78; --f-hatch: #dcc8b4; --f-dim: #6e5a4d; --f-text: #2a1d17; --f-label-bg: #f3e6d6;
+  --f-picket: #4a362c; --f-rail: #2a1d17; --f-mesh: #a4452c; --f-rab: #7d6a5e;
+}
+h1, h2 { font-weight: 700; letter-spacing: -0.035em; }
+h1 { font-size: clamp(34px, 5vw, 60px); }
+.demobar { background: #3a2a22; color: #ead9c8; }
+.eyebrow { color: var(--green); letter-spacing: .12em; }
+.eyebrow--light { color: #f0b49d; }
+.btn { border-radius: 999px; }
+.btn--accent, .btn--accent:hover { color: #fff; }
+.btn--accent { box-shadow: 0 10px 24px -12px rgb(164 69 44 / .7); }
+.btn--line { border-color: var(--ink); }
+.btn--line:hover { color: var(--paper); }
+.facts li::before { width: 8px; height: 8px; border-radius: 50%; top: .55em; background: var(--green); }
+
+.calc { border-color: var(--line); box-shadow: 0 30px 60px -34px rgb(90 45 25 / .35); }
+.calc__draw { background-color: #f3e6d6;
+  background-image: linear-gradient(rgb(164 69 44 / .08) 1px, transparent 1px), linear-gradient(90deg, rgb(164 69 44 / .08) 1px, transparent 1px); }
+.chip span { border-radius: 999px; border-color: var(--line); }
+.chip--type span { border-radius: 14px; }
+.chip:hover span { border-color: #cdb39c; }
+.len__num { background: #fff; border-radius: 999px; }
+.calc__total { background: var(--dark); }
+.calc__label, .calc__break { color: #c9b4a4; }
+
+.sec--steps { background: #efe2d2; border-color: #e3d1bd; }
+.steps li::before { color: var(--green); border-bottom: 2px dotted var(--green); font-size: 22px; }
+.plist li { border-bottom-style: dashed; }
+.works img { border-radius: 16px; }
+.contacts { background: #3a2a22; }
+.contacts dt { color: #c9b4a4; }
+.contacts__tel:hover { color: #f0b49d; }
+.mbar { color: #fff; border-radius: 999px; }
+
+/* логотип — кирпичная кладка */
+.logo__mark { width: 26px; height: 20px; border-radius: 3px; background:
+  linear-gradient(var(--paper) 0 0) 0 33% / 100% 2px no-repeat, linear-gradient(var(--paper) 0 0) 0 67% / 100% 2px no-repeat,
+  linear-gradient(var(--paper) 0 0) 50% 0 / 2px 33% no-repeat, linear-gradient(var(--paper) 0 0) 25% 50% / 2px 34% no-repeat,
+  linear-gradient(var(--paper) 0 0) 75% 50% / 2px 34% no-repeat, linear-gradient(var(--paper) 0 0) 50% 100% / 2px 33% no-repeat, var(--green); }
+
+/* 3D */
+.view__btn.is-on { background: var(--green); }
+.swatch.is-on { outline-color: var(--green); }
