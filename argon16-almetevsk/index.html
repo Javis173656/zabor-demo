@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Argon16 — сварочные работы, Альметьевск</title>
+<meta name="description" content="Сварка на выезде и в мастерской: ворота, заборы, трубы, аргон. Посчитайте примерную стоимость онлайн. Альметьевск.">
+<meta name="theme-color" content="#f3f1ec">
+<link rel="icon" href="data:,">
+<link rel="preload" href="../t/profil/assets/fonts/golos-cyr.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../t/profil/assets/fonts/unbounded-cyr.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../t/profil/assets/style.css">
+
+<style>
+@font-face{font-family:Golos;font-weight:400 700;font-display:swap;src:url(../t/profil/assets/fonts/golos-cyr.woff2) format("woff2");unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:Golos;font-weight:400 700;font-display:swap;src:url(../t/profil/assets/fonts/golos-lat.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:Golos;font-weight:400 700;font-display:swap;src:url(../t/profil/assets/fonts/golos-latext.woff2) format("woff2");unicode-range:U+20BD}
+@font-face{font-family:Unbounded;font-weight:500 800;font-display:swap;src:url(../t/profil/assets/fonts/unbounded-cyr.woff2) format("woff2");unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:Unbounded;font-weight:500 800;font-display:swap;src:url(../t/profil/assets/fonts/unbounded-lat.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+</style>
+</head>
+<body class="theme-light">
+<div class="demobar">Демо-версия сайта для «Argon16». Цены примерные — подставим ваши.</div>
+<header class="hdr">
+  <div class="wrap hdr__in">
+    <a class="logo " href="#top"><span class="logo__mark" aria-hidden="true"></span><span>Argon16</span></a>
+    <nav class="hdr__nav"><a href="#calc">Калькулятор</a><a href="#prices">Цены</a><a href="#steps">Как работаем</a><a href="#contacts">Контакты</a></nav>
+    <a class="hdr__tel" href="tel:+79172513580">+7 (917) 251-35-80</a>
+  </div>
+</header>
+<main id="top">
+<section class="hero wrap">
+  <div class="hero__text">
+    <p class="eyebrow">Сварка на выезде, аргон, ремонт металла · Альметьевск</p>
+    <h1>Сварка на выезде. Цена — за минуту</h1>
+    <p class="lead">Выберите, что нужно сварить, и сколько примерно работы — калькулятор покажет цену. Не знаете объём? Пришлите фото — оценим.</p>
+    <ul class="facts"><li><b>★ 4,6</b> на картах · 9 отзывов</li><li>Выезд по городу <b>бесплатно</b></li><li>Сварка от <b>1 200&nbsp;₽</b> в час</li></ul>
+    <div class="hero__cta">
+      <a class="btn btn--accent" href="tel:+79172513580">Вызвать сварщика</a>
+      
+    </div>
+  </div>
+
+  <form class="calc" id="calc" aria-label="Калькулятор стоимости сварки">
+    <div class="calc__draw" id="draw">
+      <svg id="fence" viewBox="0 0 640 300" role="img" aria-label="Схема"></svg>
+    </div>
+    <div class="calc__body">
+      <fieldset class="calc__group">
+        <legend>Что нужно</legend>
+        <div class="chips chips--types">
+          <label class="chip chip--type"><input type="radio" name="type" value="vyezd" checked>
+            <span><b>Сварка на выезде</b><small>от 1 500 ₽/ч</small></span></label><label class="chip chip--type"><input type="radio" name="type" value="argon" >
+            <span><b>Аргон: алюминий, нержавейка</b><small>от 2 000 ₽/ч</small></span></label><label class="chip chip--type"><input type="radio" name="type" value="vorota" >
+            <span><b>Ремонт ворот и заборов</b><small>от 1 500 ₽/ч</small></span></label><label class="chip chip--type"><input type="radio" name="type" value="truby" >
+            <span><b>Трубы и отопление</b><small>от 1 800 ₽/ч</small></span></label><label class="chip chip--type"><input type="radio" name="type" value="masterskaya" >
+            <span><b>Сварка в мастерской</b><small>от 1 200 ₽/ч</small></span></label>
+        </div>
+      </fieldset>
+      <fieldset class="calc__group calc__len">
+          <legend>Сколько примерно работы</legend>
+          <div class="len"><input type="range" id="hRange" min="1" max="8" step="0.5" value="2" aria-label="Часов работы">
+          <label class="len__num"><input type="number" id="h" min="1" max="8" step="0.5" value="2" inputmode="decimal"><span>ч</span></label></div>
+        </fieldset>
+      <fieldset class="calc__group">
+        <legend>Дополнительно</legend>
+        <div class="chips">
+          <label class="chip"><input type="checkbox" name="opt" value="zagorod"><span>Выезд за город <small>1 000 ₽</small></span></label><label class="chip"><input type="checkbox" name="opt" value="srochno"><span>Срочно, сегодня <small>1 500 ₽</small></span></label><label class="chip"><input type="checkbox" name="opt" value="pokraska"><span>Зачистка и покраска швов <small>1 000 ₽</small></span></label>
+        </div>
+      </fieldset>
+    </div>
+    <div class="calc__total">
+      <div>
+        <span class="calc__label">Примерно, за работу</span>
+        <output id="total" class="calc__sum">от 3 000 <span class="rub">₽</span></output>
+        <span class="calc__break" id="break">Сварка на выезде, 2 ч</span>
+      </div>
+      <a class="btn btn--accent" href="tel:+79172513580">Вызвать сварщика</a>
+    </div>
+  </form>
+</section>
+
+<section class="sec wrap" id="prices">
+  <div class="sec__head"><p class="eyebrow">Цены</p><h2>Сварочные работы — цена за час</h2></div>
+  <div class="prices">
+    <ul class="plist">
+      <li><span class="plist__t">Сварка на выезде<small>за час работы</small></span><span class="plist__dots"></span><b>от 1 500 ₽</b></li><li><span class="plist__t">Аргон: алюминий, нержавейка<small>за час работы</small></span><span class="plist__dots"></span><b>от 2 000 ₽</b></li><li><span class="plist__t">Ремонт ворот и заборов<small>за час работы</small></span><span class="plist__dots"></span><b>от 1 500 ₽</b></li><li><span class="plist__t">Трубы и отопление<small>за час работы</small></span><span class="plist__dots"></span><b>от 1 800 ₽</b></li><li><span class="plist__t">Сварка в мастерской<small>за час работы</small></span><span class="plist__dots"></span><b>от 1 200 ₽</b></li>
+      <li><span class="plist__t">Выезд за город</span><span class="plist__dots"></span><b>1 000 ₽</b></li><li><span class="plist__t">Срочно, сегодня</span><span class="plist__dots"></span><b>1 500 ₽</b></li><li><span class="plist__t">Зачистка и покраска швов</span><span class="plist__dots"></span><b>1 000 ₽</b></li>
+    </ul>
+    <div class="plist__col">
+      <p class="plist__h">Что ещё варим</p>
+      <ul class="plist">
+      <li><span class="plist__t">Калитка или решётка на окно</span><span class="plist__dots"></span><b>от 6 000 ₽</b></li><li><span class="plist__t">Мангал на заказ</span><span class="plist__dots"></span><b>от 9 000 ₽</b></li><li><span class="plist__t">Врезка в трубу отопления</span><span class="plist__dots"></span><b>от 2 500 ₽</b></li><li><span class="plist__t">Сварка алюминия: радиатор, бак, деталь</span><span class="plist__dots"></span><b>от 1 500 ₽</b></li><li><span class="plist__t">Ремонт навесов и козырьков</span><span class="plist__dots"></span><b>от 2 000 ₽</b></li><li><span class="plist__t">Резка металла на выезде</span><span class="plist__dots"></span><b>от 1 200 ₽/час</b></li>
+      <li><span class="plist__t">Выезд по городу</span><span class="plist__dots"></span><b>бесплатно</b></li>
+      </ul>
+    </div>
+  </div>
+  <p class="note">Точную цену скажем по фото или на месте — <a href="tel:+79172513580">позвоните</a>.</p>
+  <p class="note">Цены на этой странице — пример для демонстрации. В готовом сайте будут ваши.</p>
+</section>
+
+<section class="sec sec--steps" id="steps">
+  <div class="wrap">
+    <div class="sec__head"><p class="eyebrow">Как работаем</p><h2>От фото до готовой работы</h2></div>
+    <ol class="steps">
+      <li><b>Фото или звонок</b><p>Пришлите фото того, что нужно сварить, или позвоните — назовём примерную цену.</p></li><li><b>Выезд</b><p>Приедем с аппаратом и генератором, электричество на месте не нужно. Выезд по городу бесплатно.</p></li><li><b>Работа</b><p>Варим, зачищаем швы, если нужно — красим.</p></li><li><b>Оплата</b><p>Платите по факту, за сделанную работу.</p></li>
+    </ol>
+  </div>
+</section>
+
+
+
+<section class="contacts" id="contacts">
+  <div class="wrap contacts__in">
+    <div>
+      <p class="eyebrow eyebrow--light">Контакты</p>
+      <h2>Argon16</h2>
+      <a class="contacts__tel" href="tel:+79172513580">+7 (917) 251-35-80</a>
+      <dl>
+        <div><dt>Адрес</dt><dd>Альметьевск, улица Татарстан</dd></div>
+        <div><dt>Часы</dt><dd>пн-пт 10:00–18:00</dd></div>
+      </dl>
+    </div>
+    <div class="contacts__acts">
+      <a class="btn btn--accent" href="tel:+79172513580">Позвонить</a>
+      <a class="btn btn--light" href="https://yandex.ru/maps/org/158615854981/" target="_blank" rel="noopener">Как добраться</a>
+      
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="ftr wrap">
+  <span>© 2026 Argon16</span>
+  <span>Демо-версия сайта, подготовлена для «Argon16»</span>
+</footer>
+
+<a class="mbar" href="tel:+79172513580"><span>Вызвать сварщика</span><output id="mtotal">от 3 000 ₽</output></a>
+
+<script type="application/json" id="site-config">{"niche":"svarka","items":[{"id":"vyezd","title":"Сварка на выезде","price":1500},{"id":"argon","title":"Аргон: алюминий, нержавейка","price":2000},{"id":"vorota","title":"Ремонт ворот и заборов","price":1500},{"id":"truby","title":"Трубы и отопление","price":1800},{"id":"masterskaya","title":"Сварка в мастерской","price":1200}],"options":[{"id":"zagorod","title":"Выезд за город","price":1000,"unit":"fixed"},{"id":"srochno","title":"Срочно, сегодня","price":1500,"unit":"fixed"},{"id":"pokraska","title":"Зачистка и покраска швов","price":1000,"unit":"fixed"}],"sizes":{"hours":{"min":1,"max":8,"step":0.5,"value":2}}}</script>
+<script src="../t/profil/assets/niche.js" defer></script>
+<script>(function(){try{var k='wz-me',s=sessionStorage,v='wzv:'+"argon16-almetevsk";if(location.hash=='#me'){localStorage.setItem(k,'1');history.replaceState(null,'',location.pathname+location.search)}if(localStorage.getItem(k)||s.getItem(v))return;s.setItem(v,'1');new Image().src="https://zabor-builder.perevernihatamaks.workers.dev/v/argon16-almetevsk"+'?d='+(matchMedia('(pointer:coarse)').matches?'m':'d')}catch(e){}})()</script></body>
+</html>
