@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Импульс — ворота и автоматика, Стерлитамак</title>
+<meta name="description" content="Откатные, распашные и гаражные ворота с автоматикой под ключ. Посчитайте примерную стоимость онлайн. Стерлитамак.">
+<meta name="theme-color" content="#f3f1ec">
+<link rel="icon" href="data:,">
+<link rel="preload" href="../t/profil/assets/fonts/golos-cyr.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../t/profil/assets/fonts/unbounded-cyr.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../t/profil/assets/style.css">
+
+<style>
+@font-face{font-family:Golos;font-weight:400 700;font-display:swap;src:url(../t/profil/assets/fonts/golos-cyr.woff2) format("woff2");unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:Golos;font-weight:400 700;font-display:swap;src:url(../t/profil/assets/fonts/golos-lat.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:Golos;font-weight:400 700;font-display:swap;src:url(../t/profil/assets/fonts/golos-latext.woff2) format("woff2");unicode-range:U+20BD}
+@font-face{font-family:Unbounded;font-weight:500 800;font-display:swap;src:url(../t/profil/assets/fonts/unbounded-cyr.woff2) format("woff2");unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:Unbounded;font-weight:500 800;font-display:swap;src:url(../t/profil/assets/fonts/unbounded-lat.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+</style>
+</head>
+<body class="theme-light">
+<div class="demobar">Демо-версия сайта для «Импульс». Цены примерные — подставим ваши.</div>
+<header class="hdr">
+  <div class="wrap hdr__in">
+    <a class="logo " href="#top"><span class="logo__mark" aria-hidden="true"></span><span>Импульс</span></a>
+    <nav class="hdr__nav"><a href="#calc">Калькулятор</a><a href="#prices">Цены</a><a href="#steps">Как работаем</a><a href="#contacts">Контакты</a></nav>
+    <a class="hdr__tel" href="tel:+79872586909">+7 (987) 258-69-09</a>
+  </div>
+</header>
+<main id="top">
+<section class="hero wrap">
+  <div class="hero__text">
+    <p class="eyebrow">Ворота, автоматика, шлагбаумы · Стерлитамак</p>
+    <h1>Ворота под ключ. Цена — за минуту</h1>
+    <p class="lead">Выберите тип ворот, ширину проёма и автоматику — калькулятор сразу покажет примерную стоимость с монтажом. Точную цену назовём после замера.</p>
+    <ul class="facts"><li><b>★ 3,5</b> на картах · 16 отзывов</li><li>Выезд замерщика <b>бесплатно</b></li><li>Ворота от <b>32 000&nbsp;₽</b></li></ul>
+    <div class="hero__cta">
+      <a class="btn btn--accent" href="tel:+79872586909">Вызвать замерщика</a>
+      
+    </div>
+  </div>
+
+  <form class="calc" id="calc" aria-label="Калькулятор стоимости ворот">
+    <div class="calc__draw" id="draw">
+      <svg id="fence" viewBox="0 0 640 300" role="img" aria-label="Схема"></svg>
+    </div>
+    <div class="calc__body">
+      <fieldset class="calc__group">
+        <legend>Тип ворот</legend>
+        <div class="chips chips--types">
+          <label class="chip chip--type"><input type="radio" name="type" value="otkatnye" checked>
+            <span><b>Откатные ворота</b><small>от 85 000 ₽ · 4 м</small></span></label><label class="chip chip--type"><input type="radio" name="type" value="raspashnye" >
+            <span><b>Распашные ворота</b><small>от 32 000 ₽ · 4 м</small></span></label><label class="chip chip--type"><input type="radio" name="type" value="sekcionnye" >
+            <span><b>Секционные гаражные</b><small>от 75 000 ₽ · 3 м</small></span></label><label class="chip chip--type"><input type="radio" name="type" value="rolvorota" >
+            <span><b>Рольворота</b><small>от 50 000 ₽ · 3 м</small></span></label>
+        </div>
+      </fieldset>
+      <fieldset class="calc__group calc__len">
+          <legend>Ширина проёма</legend>
+          <div class="len"><input type="range" id="wRange" min="2" max="8" step="0.5" value="4" aria-label="Ширина проёма, метров">
+          <label class="len__num"><input type="number" id="w" min="2" max="8" step="0.5" value="4" inputmode="decimal"><span>м</span></label></div>
+        </fieldset>
+      <fieldset class="calc__group">
+        <legend>Автоматика и дополнительно</legend>
+        <div class="chips">
+          <label class="chip"><input type="checkbox" name="opt" value="avtomatika"><span>Автоматика (привод + 2 пульта) <small>38 000 ₽</small></span></label><label class="chip"><input type="checkbox" name="opt" value="kalitka"><span>Калитка <small>12 000 ₽</small></span></label><label class="chip"><input type="checkbox" name="opt" value="gsm"><span>Открывать с телефона (GSM) <small>9 000 ₽</small></span></label><label class="chip"><input type="checkbox" name="opt" value="fotoelementy"><span>Фотоэлементы безопасности <small>4 500 ₽</small></span></label><label class="chip"><input type="checkbox" name="opt" value="demontazh-vorot"><span>Демонтаж старых ворот <small>5 000 ₽</small></span></label>
+        </div>
+      </fieldset>
+    </div>
+    <div class="calc__total">
+      <div>
+        <span class="calc__label">Примерно, с монтажом</span>
+        <output id="total" class="calc__sum">от 85 000 <span class="rub">₽</span></output>
+        <span class="calc__break" id="break">Откатные ворота, проём 4 м</span>
+      </div>
+      <a class="btn btn--accent" href="tel:+79872586909">Вызвать замерщика</a>
+    </div>
+  </form>
+</section>
+
+<section class="sec wrap" id="prices">
+  <div class="sec__head"><p class="eyebrow">Цены</p><h2>Стоимость ворот с монтажом</h2></div>
+  <div class="prices">
+    <ul class="plist">
+      <li><span class="plist__t">Откатные ворота<small>проём 4 м, с монтажом</small></span><span class="plist__dots"></span><b>от 85 000 ₽</b></li><li><span class="plist__t">Распашные ворота<small>проём 4 м, с монтажом</small></span><span class="plist__dots"></span><b>от 32 000 ₽</b></li><li><span class="plist__t">Секционные гаражные<small>проём 3 м, с монтажом</small></span><span class="plist__dots"></span><b>от 75 000 ₽</b></li><li><span class="plist__t">Рольворота<small>проём 3 м, с монтажом</small></span><span class="plist__dots"></span><b>от 50 000 ₽</b></li>
+      <li><span class="plist__t">Автоматика (привод + 2 пульта)</span><span class="plist__dots"></span><b>38 000 ₽</b></li><li><span class="plist__t">Калитка</span><span class="plist__dots"></span><b>12 000 ₽</b></li><li><span class="plist__t">Открывать с телефона (GSM)</span><span class="plist__dots"></span><b>9 000 ₽</b></li><li><span class="plist__t">Фотоэлементы безопасности</span><span class="plist__dots"></span><b>4 500 ₽</b></li><li><span class="plist__t">Демонтаж старых ворот</span><span class="plist__dots"></span><b>5 000 ₽</b></li>
+    </ul>
+    <div class="plist__col">
+      <p class="plist__h">Ещё делаем</p>
+      <ul class="plist">
+      <li><span class="plist__t">Автоматика на ваши ворота</span><span class="plist__dots"></span><b>от 35 000 ₽</b></li><li><span class="plist__t">Шлагбаум с автоматикой</span><span class="plist__dots"></span><b>от 55 000 ₽</b></li><li><span class="plist__t">Рольставни на окна</span><span class="plist__dots"></span><b>от 9 000 ₽/м²</b></li><li><span class="plist__t">Ремонт и обслуживание ворот</span><span class="plist__dots"></span><b>от 2 500 ₽</b></li>
+      <li><span class="plist__t">Выезд замерщика</span><span class="plist__dots"></span><b>бесплатно</b></li>
+      </ul>
+    </div>
+  </div>
+  
+  <p class="note">Цены на этой странице — пример для демонстрации. В готовом сайте будут ваши.</p>
+</section>
+
+<section class="sec sec--steps" id="steps">
+  <div class="wrap">
+    <div class="sec__head"><p class="eyebrow">Как работаем</p><h2>От звонка до работающих ворот</h2></div>
+    <ol class="steps">
+      <li><b>Заявка</b><p>Позвоните или прикиньте цену в калькуляторе — подскажем, какие ворота подойдут.</p></li><li><b>Замер</b><p>Приедем, замерим проём и посмотрим, где ставить привод — бесплатно.</p></li><li><b>Смета</b><p>Считаем точную стоимость ворот, автоматики и монтажа до начала работ.</p></li><li><b>Монтаж</b><p>Устанавливаем ворота, подключаем и настраиваем автоматику, выдаём пульты.</p></li>
+    </ol>
+  </div>
+</section>
+
+
+
+<section class="contacts" id="contacts">
+  <div class="wrap contacts__in">
+    <div>
+      <p class="eyebrow eyebrow--light">Контакты</p>
+      <h2>Импульс</h2>
+      <a class="contacts__tel" href="tel:+79872586909">+7 (987) 258-69-09</a>
+      <dl>
+        <div><dt>Адрес</dt><dd>Стерлитамак, улица Баумана, 21</dd></div>
+        <div><dt>Часы</dt><dd>пн-чт 09:00–18:00, перерыв 13:00–14:00; пт 09:00–17:00, перерыв 13:00–14:00</dd></div>
+      </dl>
+    </div>
+    <div class="contacts__acts">
+      <a class="btn btn--accent" href="tel:+79872586909">Позвонить</a>
+      <a class="btn btn--light" href="https://yandex.ru/maps/org/1260268465/" target="_blank" rel="noopener">Как добраться</a>
+      
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="ftr wrap">
+  <span>© 2026 Импульс</span>
+  <span>Демо-версия сайта, подготовлена для «Импульс»</span>
+</footer>
+
+<a class="mbar" href="tel:+79872586909"><span>Вызвать замерщика</span><output id="mtotal">от 85 000 ₽</output></a>
+
+<script type="application/json" id="site-config">{"niche":"gates","items":[{"id":"otkatnye","title":"Откатные ворота","price":85000,"base":4},{"id":"raspashnye","title":"Распашные ворота","price":32000,"base":4},{"id":"sekcionnye","title":"Секционные гаражные","price":75000,"base":3},{"id":"rolvorota","title":"Рольворота","price":50000,"base":3}],"options":[{"id":"avtomatika","title":"Автоматика (привод + 2 пульта)","price":38000,"unit":"fixed"},{"id":"kalitka","title":"Калитка","price":12000,"unit":"fixed"},{"id":"gsm","title":"Открывать с телефона (GSM)","price":9000,"unit":"fixed"},{"id":"fotoelementy","title":"Фотоэлементы безопасности","price":4500,"unit":"fixed"},{"id":"demontazh-vorot","title":"Демонтаж старых ворот","price":5000,"unit":"fixed"}],"sizes":{"width":{"min":2,"max":8,"step":0.5}}}</script>
+<script src="../t/profil/assets/niche.js" defer></script>
+<script>(function(){try{var k='wz-me',s=sessionStorage,v='wzv:'+"impuls-sterlitamak";if(location.hash=='#me'){localStorage.setItem(k,'1');history.replaceState(null,'',location.pathname+location.search)}if(localStorage.getItem(k)||s.getItem(v))return;s.setItem(v,'1');new Image().src="https://zabor-builder.perevernihatamaks.workers.dev/v/impuls-sterlitamak"+'?d='+(matchMedia('(pointer:coarse)').matches?'m':'d')}catch(e){}})()</script></body>
+</html>
