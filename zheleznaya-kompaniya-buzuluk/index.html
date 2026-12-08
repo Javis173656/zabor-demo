@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Железная компания — навесы и металлоконструкции, Бузулук</title>
+<meta name="description" content="Навесы, лестницы, ограждения и металлоконструкции на заказ. Посчитайте примерную стоимость навеса онлайн. Бузулук.">
+<meta name="theme-color" content="#f3f1ec">
+<link rel="icon" href="data:,">
+<link rel="preload" href="../t/profil/assets/fonts/golos-cyr.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../t/profil/assets/fonts/unbounded-cyr.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../t/profil/assets/style.css">
+
+<style>
+@font-face{font-family:Golos;font-weight:400 700;font-display:swap;src:url(../t/profil/assets/fonts/golos-cyr.woff2) format("woff2");unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:Golos;font-weight:400 700;font-display:swap;src:url(../t/profil/assets/fonts/golos-lat.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:Golos;font-weight:400 700;font-display:swap;src:url(../t/profil/assets/fonts/golos-latext.woff2) format("woff2");unicode-range:U+20BD}
+@font-face{font-family:Unbounded;font-weight:500 800;font-display:swap;src:url(../t/profil/assets/fonts/unbounded-cyr.woff2) format("woff2");unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:Unbounded;font-weight:500 800;font-display:swap;src:url(../t/profil/assets/fonts/unbounded-lat.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+</style>
+</head>
+<body class="theme-light">
+<div class="demobar">Демо-версия сайта для «Железная компания». Цены примерные — подставим ваши.</div>
+<header class="hdr">
+  <div class="wrap hdr__in">
+    <a class="logo " href="#top"><span class="logo__mark" aria-hidden="true"></span><span>Железная компания</span></a>
+    <nav class="hdr__nav"><a href="#calc">Калькулятор</a><a href="#prices">Цены</a><a href="#steps">Как работаем</a><a href="#contacts">Контакты</a></nav>
+    <a class="hdr__tel" href="tel:+79228844425">+7 (922) 884-44-25</a>
+  </div>
+</header>
+<main id="top">
+<section class="hero wrap">
+  <div class="hero__text">
+    <p class="eyebrow">Навесы, металлоконструкции, сварка · Бузулук</p>
+    <h1>Навес под ключ. Цена — за минуту</h1>
+    <p class="lead">Выберите кровлю и размер — калькулятор покажет примерную стоимость навеса с монтажом. Лестницы, ограждения, козырьки и конструкции по чертежу — тоже делаем.</p>
+    <ul class="facts"><li><b>★ 4</b> на картах · 4 отзыва</li><li>Выезд замерщика <b>бесплатно</b></li><li>Навесы от <b>3 200&nbsp;₽</b> за м²</li></ul>
+    <div class="hero__cta">
+      <a class="btn btn--accent" href="tel:+79228844425">Вызвать замерщика</a>
+      
+    </div>
+  </div>
+
+  <form class="calc" id="calc" aria-label="Калькулятор стоимости навеса">
+    <div class="calc__draw" id="draw">
+      <svg id="fence" viewBox="0 0 640 300" role="img" aria-label="Схема"></svg>
+    </div>
+    <div class="calc__body">
+      <fieldset class="calc__group">
+        <legend>Кровля</legend>
+        <div class="chips chips--types">
+          <label class="chip chip--type"><input type="radio" name="type" value="polikarbonat" checked>
+            <span><b>Поликарбонат</b><small>от 3 200 ₽/м²</small></span></label><label class="chip chip--type"><input type="radio" name="type" value="profnastil" >
+            <span><b>Профнастил</b><small>от 3 600 ₽/м²</small></span></label><label class="chip chip--type"><input type="radio" name="type" value="metallocherepica" >
+            <span><b>Металлочерепица</b><small>от 4 300 ₽/м²</small></span></label>
+        </div>
+      </fieldset>
+      <fieldset class="calc__group calc__len">
+          <legend>Длина навеса</legend>
+          <div class="len"><input type="range" id="lRange" min="2" max="15" step="0.5" value="6" aria-label="Длина, метров">
+          <label class="len__num"><input type="number" id="l" min="2" max="15" step="0.5" value="6" inputmode="decimal"><span>м</span></label></div>
+        </fieldset>
+        <fieldset class="calc__group calc__len">
+          <legend>Ширина навеса</legend>
+          <div class="len"><input type="range" id="wRange" min="2" max="8" step="0.5" value="4" aria-label="Ширина, метров">
+          <label class="len__num"><input type="number" id="w" min="2" max="8" step="0.5" value="4" inputmode="decimal"><span>м</span></label></div>
+        </fieldset>
+      <fieldset class="calc__group">
+        <legend>Дополнительно</legend>
+        <div class="chips">
+          <label class="chip"><input type="checkbox" name="opt" value="vodostok"><span>Водосток <small>6 000 ₽</small></span></label><label class="chip"><input type="checkbox" name="opt" value="pokraska"><span>Порошковая покраска каркаса <small>450 ₽/м²</small></span></label><label class="chip"><input type="checkbox" name="opt" value="ploshchadka"><span>Бетонная площадка под навесом <small>1 600 ₽/м²</small></span></label>
+        </div>
+      </fieldset>
+    </div>
+    <div class="calc__total">
+      <div>
+        <span class="calc__label">Примерно, с монтажом</span>
+        <output id="total" class="calc__sum">от 76 800 <span class="rub">₽</span></output>
+        <span class="calc__break" id="break">Поликарбонат, 6 × 4 м = 24 м²</span>
+      </div>
+      <a class="btn btn--accent" href="tel:+79228844425">Вызвать замерщика</a>
+    </div>
+  </form>
+</section>
+
+<section class="sec wrap" id="prices">
+  <div class="sec__head"><p class="eyebrow">Цены</p><h2>Навесы — за квадратный метр с монтажом</h2></div>
+  <div class="prices">
+    <ul class="plist">
+      <li><span class="plist__t">Поликарбонат<small>навес, за м² с монтажом</small></span><span class="plist__dots"></span><b>от 3 200 ₽</b></li><li><span class="plist__t">Профнастил<small>навес, за м² с монтажом</small></span><span class="plist__dots"></span><b>от 3 600 ₽</b></li><li><span class="plist__t">Металлочерепица<small>навес, за м² с монтажом</small></span><span class="plist__dots"></span><b>от 4 300 ₽</b></li>
+      <li><span class="plist__t">Водосток</span><span class="plist__dots"></span><b>6 000 ₽</b></li><li><span class="plist__t">Порошковая покраска каркаса</span><span class="plist__dots"></span><b>450 ₽/м²</b></li><li><span class="plist__t">Бетонная площадка под навесом</span><span class="plist__dots"></span><b>1 600 ₽/м²</b></li>
+    </ul>
+    <div class="plist__col">
+      <p class="plist__h">Металлоконструкции на заказ</p>
+      <ul class="plist">
+      <li><span class="plist__t">Лестница на металлокаркасе</span><span class="plist__dots"></span><b>от 45 000 ₽</b></li><li><span class="plist__t">Перила и ограждения</span><span class="plist__dots"></span><b>от 3 500 ₽/м</b></li><li><span class="plist__t">Козырёк над крыльцом</span><span class="plist__dots"></span><b>от 12 000 ₽</b></li><li><span class="plist__t">Ворота и калитки</span><span class="plist__dots"></span><b>от 30 000 ₽</b></li><li><span class="plist__t">Художественная ковка</span><span class="plist__dots"></span><b>от 4 500 ₽/м</b></li><li><span class="plist__t">Сварочные работы с выездом</span><span class="plist__dots"></span><b>от 1 500 ₽/час</b></li>
+      <li><span class="plist__t">Выезд замерщика</span><span class="plist__dots"></span><b>бесплатно</b></li>
+      </ul>
+    </div>
+  </div>
+  
+  <p class="note">Цены на этой странице — пример для демонстрации. В готовом сайте будут ваши.</p>
+</section>
+
+<section class="sec sec--steps" id="steps">
+  <div class="wrap">
+    <div class="sec__head"><p class="eyebrow">Как работаем</p><h2>От звонка до готовой конструкции</h2></div>
+    <ol class="steps">
+      <li><b>Заявка</b><p>Позвоните или прикиньте цену навеса в калькуляторе. Для другой конструкции пришлите фото или эскиз.</p></li><li><b>Замер</b><p>Приедем, замерим место и обсудим материал — бесплатно.</p></li><li><b>Эскиз и смета</b><p>Покажем, как будет выглядеть, и посчитаем точную стоимость до начала работ.</p></li><li><b>Изготовление и монтаж</b><p>Варим в своём цеху, красим и монтируем на месте.</p></li>
+    </ol>
+  </div>
+</section>
+
+
+
+<section class="contacts" id="contacts">
+  <div class="wrap contacts__in">
+    <div>
+      <p class="eyebrow eyebrow--light">Контакты</p>
+      <h2>Железная компания</h2>
+      <a class="contacts__tel" href="tel:+79228844425">+7 (922) 884-44-25</a>
+      <dl>
+        <div><dt>Адрес</dt><dd>Бузулук, Пионерская улица, 65</dd></div>
+        <div><dt>Часы</dt><dd>пн-пт 09:00–18:00</dd></div>
+      </dl>
+    </div>
+    <div class="contacts__acts">
+      <a class="btn btn--accent" href="tel:+79228844425">Позвонить</a>
+      <a class="btn btn--light" href="https://yandex.ru/maps/org/1740015189/" target="_blank" rel="noopener">Как добраться</a>
+      
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="ftr wrap">
+  <span>© 2026 Железная компания</span>
+  <span>Демо-версия сайта, подготовлена для «Железная компания»</span>
+</footer>
+
+<a class="mbar" href="tel:+79228844425"><span>Вызвать замерщика</span><output id="mtotal">от 76 800 ₽</output></a>
+
+<script type="application/json" id="site-config">{"niche":"metal","items":[{"id":"polikarbonat","title":"Поликарбонат","price":3200},{"id":"profnastil","title":"Профнастил","price":3600},{"id":"metallocherepica","title":"Металлочерепица","price":4300}],"options":[{"id":"vodostok","title":"Водосток","price":6000,"unit":"fixed"},{"id":"pokraska","title":"Порошковая покраска каркаса","price":450,"unit":"m2"},{"id":"ploshchadka","title":"Бетонная площадка под навесом","price":1600,"unit":"m2"}],"sizes":{"length":{"min":2,"max":15,"step":0.5,"value":6},"width":{"min":2,"max":8,"step":0.5,"value":4}}}</script>
+<script src="../t/profil/assets/niche.js" defer></script>
+<script>(function(){try{var k='wz-me',s=sessionStorage,v='wzv:'+"zheleznaya-kompaniya-buzuluk";if(location.hash=='#me'){localStorage.setItem(k,'1');history.replaceState(null,'',location.pathname+location.search)}if(localStorage.getItem(k)||s.getItem(v))return;s.setItem(v,'1');new Image().src="https://zabor-builder.perevernihatamaks.workers.dev/v/zheleznaya-kompaniya-buzuluk"+'?d='+(matchMedia('(pointer:coarse)').matches?'m':'d')}catch(e){}})()</script></body>
+</html>
